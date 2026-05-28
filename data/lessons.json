@@ -1,0 +1,40 @@
+[
+  {
+    "id": "jp-a1-night-phrases-01",
+    "title": "Japanese A1 Night Phrases 01",
+    "language": "Japanese",
+    "level": "A1",
+    "theme": "Evening Routine",
+    "published": "2026-05-20",
+    "youtubeUrl": "https://www.youtube.com/watch?v=REPLACE_WITH_VIDEO_ID",
+    "cleanTranscript": "Good evening.\nHow was your day?\nI am getting ready to sleep.\nLet us review simple phrases calmly.",
+    "downloads": [
+      { "label": "Review Text (.txt)", "path": "samples/jp-a1-night-phrases-01.txt" },
+      { "label": "Captions (.vtt)", "path": "samples/jp-a1-night-phrases-01.vtt" }
+    ]
+  },
+  {
+    "id": "es-a2-travel-phrases-01",
+    "title": "Spanish A2 Travel Phrases 01",
+    "language": "Spanish",
+    "level": "A2",
+    "theme": "Airport Check-in",
+    "published": "2026-05-24",
+    "youtubeUrl": "https://www.youtube.com/watch?v=REPLACE_WITH_VIDEO_ID",
+    "cleanTranscript": "I need to check in for my flight.\nCan I have a window seat?\nWhere is gate twelve?\nThank you for your help.",
+    "downloads": [
+      { "label": "Review Text (.txt)", "path": "samples/es-a2-travel-phrases-01.txt" }
+    ]
+  },
+  {
+    "id": "fr-b1-work-dialogue-01",
+    "title": "French B1 Work Dialogue 01",
+    "language": "French",
+    "level": "B1",
+    "theme": "Team Meeting",
+    "published": "2026-05-27",
+    "youtubeUrl": "https://www.youtube.com/watch?v=REPLACE_WITH_VIDEO_ID",
+    "cleanTranscript": "The meeting starts at nine.\nPlease share your weekly update.\nWe solved the client issue yesterday.\nLet us set next week goals.",
+    "downloads": []
+  }
+]
